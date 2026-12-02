@@ -1,5 +1,7 @@
 # Zcash Brasil: histórico
 
+🇬🇧 [Read this in English](README.en.md)
+
 Registro público do trabalho da [Zcash Brasil](https://github.com/zcashbr) desde 2022: uma pasta por ano, um resumo de cada report mensal publicado no fórum da Zcash e os pagamentos recebidos da Zcash Community Grants (ZCG).
 
 Os reports originais, em inglês e completos, estão no [fórum da comunidade Zcash](https://forum.zcashcommunity.com). Aqui cada mês tem um resumo em português e o link para o original.
@@ -16,6 +18,10 @@ Os reports originais, em inglês e completos, estão no [fórum da comunidade Zc
 | **Total** | | **47** | **US$ 631.116,43** | **8.135,2429 ZEC** | **US$ 24.839,00** |
 
 Valores de 2023 a novembro de 2026. O que está "a pagar" é o saldo do grant de 2026: o marco de dezembro e o restante da verba de reembolso de eventos.
+
+## Propostas
+
+O texto original das sete propostas aprovadas pela ZCG, de 2023 a 2026, está em [`propostas/`](propostas/README.md), com a data e o link de cada aprovação.
 
 ## Como ler os números
 
