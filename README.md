@@ -26,7 +26,7 @@ Valores de 2023 a novembro de 2026. O que está "a pagar" é o saldo do grant de
 
 ## Outras fontes de financiamento
 
-- **ZecHub DAO, proposta A45 (2024):** patrocínio de episódios do podcast Blockaffee, em setembro e outubro de 2024. O valor foi definido em USD na [proposta](https://daodao.zone/dao/juno1nktrulhakwm0n3wlyajpwxyg54n39xx4y8hdaqlty7mymf85vweq7m6t0y/proposals/A45) e não entra nos totais acima, que são só da ZCG. O [relato está no fórum](https://forum.zcashcommunity.com/t/zcash-global-zcash-brazil/46295/69).
+- **ZecHub DAO, proposta A45 (2024):** US$ 1.200,00 para uma ação de marketing em três frentes: campanha com o podcast Blockaffee em setembro (US$ 500), segunda edição do Especial CBDC em outubro (US$ 500) e um painel com onboarding de novos usuários (US$ 200). A [proposta](https://daodao.zone/dao/juno1nktrulhakwm0n3wlyajpwxyg54n39xx4y8hdaqlty7mymf85vweq7m6t0y/proposals/A45) foi aprovada e executada em setembro de 2024, com pagamento em ZEC após as entregas. O valor está só em USD e não entra nos totais acima, que são da ZCG. O [relato está no fórum](https://forum.zcashcommunity.com/t/zcash-global-zcash-brazil/46295/69).
 
 ## Atualização
 
