@@ -11,11 +11,11 @@ The original reports, complete and in English, are on the [Zcash Community Forum
 | Year | Grant | Reports | Paid (USD) | Paid (ZEC) | To be paid (USD) |
 |---|---|---:|---:|---:|---:|
 | [2022](2022/README.md) | Ambassador program, no ZCG grant | | | | |
-| [2023](2023/README.md) | Zcash Brazil 2023 | 12 | US$ 41.208,00 | 1.293,302 ZEC |  |
-| [2024](2024/README.md) | Zcash Global <> Zcash Brazil (4 quarters) | 12 | US$ 63.180,00 | 2.184,62 ZEC |  |
-| [2025](2025/README.md) | Zcash Brazil \| 2025 | 12 | US$ 206.582,43 | 3.878,74 ZEC |  |
-| [2026](2026/README.md) | Zcash Brazil 2026 | 11 | US$ 320.146,00 | 778,5809 ZEC | US$ 24.839,00 |
-| **Total** | | **47** | **US$ 631.116,43** | **8.135,2429 ZEC** | **US$ 24.839,00** |
+| [2023](2023/README.md) | Zcash Brazil 2023 | 12 | US$ 41,208.00 | 1,293.302 ZEC |  |
+| [2024](2024/README.md) | Zcash Global <> Zcash Brazil (4 quarters) | 12 | US$ 63,180.00 | 2,184.62 ZEC |  |
+| [2025](2025/README.md) | Zcash Brazil \| 2025 | 12 | US$ 206,582.43 | 3,878.74 ZEC |  |
+| [2026](2026/README.md) | Zcash Brazil 2026 | 11 | US$ 320,146.00 | 778.5809 ZEC | US$ 24,839.00 |
+| **Total** | | **47** | **US$ 631,116.43** | **8,135.2429 ZEC** | **US$ 24,839.00** |
 
 Figures cover 2023 through November 2026. The amount "to be paid" is the balance of the 2026 grant: the December milestone and the rest of the event reimbursement budget.
 
