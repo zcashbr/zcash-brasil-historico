@@ -5,7 +5,7 @@
 - **Aprovação:** [06/01/2025](https://forum.zcashcommunity.com/t/zcash-brazil-2025/49458/18)
 - **Grant no histórico:** Zcash Brazil | 2025
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado. A imagem do post ficou de fora; está no original.
 
 [Voltar para as propostas](README.md)
 

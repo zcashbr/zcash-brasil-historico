@@ -5,7 +5,7 @@
 - **Aprovação:** [29/12/2022](https://forum.zcashcommunity.com/t/zcash-brazil-2023-proposal/43499/17)
 - **Grant no histórico:** Zcash Brazil 2023
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado. A imagem do post ficou de fora; está no original.
 
 [Voltar para as propostas](README.md)
 

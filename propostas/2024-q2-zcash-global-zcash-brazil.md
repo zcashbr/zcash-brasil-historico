@@ -5,7 +5,7 @@
 - **Aprovação:** [03/04/2024](https://forum.zcashcommunity.com/t/zcash-global-zcash-brazil/46295/29)
 - **Grant no histórico:** Zcash Global <> Zcash Brazil Q2 2024
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado. A imagem do post ficou de fora; está no original.
 
 [Voltar para as propostas](README.md)
 
