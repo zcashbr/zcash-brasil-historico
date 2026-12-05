@@ -11,7 +11,7 @@ Em fevereiro a equipe definiu seis parceiros para 2026 e dois grandes eventos pr
 
 ## Destaques
 
-- Eventos definidos no roteiro: Tokenization (1 e 2 de junho) e Blockchain Rio (12 e 13 de agosto), ambos com estande.
+- Eventos definidos no roteiro: Tokennation (1 e 2 de junho) e Blockchain Rio (12 e 13 de agosto), ambos com estande.
 - Acordo com o NODE Hub para cinco meetups patrocinados pela Zcash; três reuniões realizadas até o momento.
 - Lançamentos: ZECA, Zcash PFP e gerador de manifesto de privacidade em 36 idiomas.
 - Música e vídeo de Carnaval da Zcash Brasil.
