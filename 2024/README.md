@@ -1,5 +1,7 @@
 # 2024
 
+🇬🇧 [Read in English](README.en.md)
+
 ## O ano em resumo
 
 - Weekly Calls de janeiro a outubro, substituídas em outubro pelo artigo semanal Zcash Shielded News, por calls e quizzes; foram publicados 10 volumes até dezembro, com versões em inglês na ZecHub.

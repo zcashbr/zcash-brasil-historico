@@ -1,5 +1,7 @@
 # 2022
 
+🇬🇧 [Read in English](README.en.md)
+
 2022 é o ano em que a Zcash Brasil começou. Não houve grant da Zcash Community Grants (ZCG) nesse ano e não há reports mensais: a comunidade funcionou dentro do programa de embaixadores da Zcash, de maio a dezembro.
 
 ## O que aconteceu
