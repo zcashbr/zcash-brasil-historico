@@ -5,7 +5,7 @@
 - **Aprovação:** [27/12/2023](https://forum.zcashcommunity.com/t/zcash-global-zcash-brazil/46295/9)
 - **Grant no histórico:** Zcash Global <> Zcash Brazil
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado, com a imagem do post.
 
 [Voltar para as propostas](README.md)
 
@@ -13,6 +13,8 @@ O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do po
 It is a great pleasure that we present a new proposal for 2024: **Zcash Global <> Zcash Brazil**
 
 I'm happy to be able to join the team in this proposal, I had published that in the 1st quarter of 2024, I wouldn't be with them, but here I am, so thank you so much to the Zcash community for all your support to make this happen.
+
+![Imagem do post original](imagens/2024-q1-zcash-global-zcash-brazil.jpeg)
 
 #### Applicant name:
 

@@ -5,7 +5,7 @@
 - **Aprovação:** [06/01/2025](https://forum.zcashcommunity.com/t/zcash-brazil-2025/49458/18)
 - **Grant no histórico:** Zcash Brazil | 2025
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado, com a imagem do post.
 
 [Voltar para as propostas](README.md)
 
@@ -27,6 +27,8 @@ We all remember how it began and how this effort was effective in attracting tal
 **Happy to say that our team has a new look and is renewed, with the synergy to make things happen in 2025.**
 
 Applicant name: @Michae2xl, @Iogy, @Minevg, @E-zec, @james_katz.
+
+![Imagem do post original](imagens/2025-zcash-brazil-2025.png)
 
 **This proposal seeks funding to expand Zcash’s presence in 2025.**
 

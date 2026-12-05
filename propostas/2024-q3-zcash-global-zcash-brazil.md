@@ -5,7 +5,7 @@
 - **Aprovação:** [09/07/2024](https://forum.zcashcommunity.com/t/zcash-global-zcash-brazil/46295/44)
 - **Grant no histórico:** Zcash Global <> Zcash Brazil Q3 2024
 
-O texto abaixo é o original, em inglês, como foi publicado. As 1 imagens do post ficaram de fora; estão no original.
+O texto abaixo é o original, em inglês, como foi publicado, com a imagem do post.
 
 [Voltar para as propostas](README.md)
 
@@ -17,6 +17,8 @@ We are excited to move forward with our new **Q3 2024** proposal. During our tri
 We look forward to continuing working together with all stakeholders of ZEC to look for opportunities to advance the awareness of the importance of privacy and to continue delivering innovative solutions that enable this fundamental value. 
 
 We can be sure that, together, we will manage to continue spreading the message that privacy is normal and is key in any healthy and progressive digital society. 
+
+![Imagem do post original](imagens/2024-q3-zcash-global-zcash-brazil.jpeg)
 
 **We are very happy to present to you our new Q3 2024 proposal:**
 
