@@ -15,7 +15,7 @@ Em maio o servidor Zcash Brasil, depois Zcash Latam e Zcash Global, completou um
 - Twitter Space com a Bankless sobre CBDCs e a importância da Zcash.
 - Sorteio de 3 Ledger Nano Plus, com 40% mais seguidores no Twitter e 200 mil impressões (300%).
 - Lançamento do bot Dizzy, criado por James Katz, que permite enviar e receber ZEC blindado e unificado; houve chamada com a comunidade, vídeo e artigo explicativo.
-- Presença na Web Summit Rio, em parceria com o NYM, com contatos com a Brave e a Transfero; também no Rio Criptohub, em um painel sobre privacidade na nova internet, no Dia da Pizza do Bitcoin.
+- Presença na Web Summit Rio, em parceria com o NYM, com contatos com a Brave e a Transfero; também no Rio Crypto Hub, em um painel sobre privacidade na nova internet, no Dia da Pizza do Bitcoin.
 - Participação no programa Data Detox, com mais de 100 crianças, 8 vídeos curtos com a DYDX PT e a Poker Night no Discord.
 - Métricas: Twitter com 881 seguidores (251 novos), Discord com 1144 membros (25 novos) e Instagram com 271 seguidores (16 novos).
 

@@ -17,7 +17,7 @@ In October the team ended the Weekly Calls, as the news kept repeating and the a
 - Return of X in Brazil: growth of 20% on X in the previous month and of 5.46% on Discord, according to the report.
 - ZecFaucet distributed more than 10 ZEC in more than 20 thousand claims and accounted for 12.5% of Orchard transactions in the period analyzed (15,829 of 126,489).
 - Dizzy got a new version on zingolib, with release planned for the following week; James Katz won the ZecHub hackathon with a betting game on zebra races.
-- Zashi and Coinbase video contest, forum banner contest, CBDC special with Blockaffee and audio jingles made by design.
+- Zashi and Coinbase video contest, forum banner contest, CBDC special with the Blockaffee podcast and audio jingles made by design.
 - Zcash Shielded News 1 and 2, ZecWeekly and weekly digests, Arborist Calls 87 and 88, version 6.0.0 of zcashd and English versions published on ZecHub.
 - Reach: X with 1,975 followers (329 new), Zcash Global with 1,904 members.
 

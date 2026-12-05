@@ -14,7 +14,7 @@ May centered on ZconV: the team broadcast the event live on YouTube and on the Z
 
 - Live broadcast of ZconV, from May 5 to 10, with simultaneous translation, translated speaker banners and an edit of shorts after the event.
 - My First Zcash, version 1, delivered and made available on Flippingbook.
-- Zpaces with Amandita (Bankless BR) and João Cury (Modular Crypto) about zero-knowledge proofs.
+- Zpaces with Amandita (Bankless BR) and João Kury (Modular Crypto) about zero-knowledge proofs.
 - Wallet workshops with Zashi and YWallet, a tutorial on updating YWallet with swaps and a mini workshop on depositing and withdrawing ZEC on exchanges.
 - Dizzy had withdrawals to transparent addresses temporarily disabled because Binance was rejecting deshielding transactions; the ZecFaucet front end was rewritten in React.js by Jhonattan Ferri.
 - Creation of MLSpamBot, a machine learning bot against spam on Discord, and start of a new Zcash Brazil website.
