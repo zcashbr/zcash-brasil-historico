@@ -1,5 +1,7 @@
 # 2025
 
+🇬🇧 [Read in English](README.en.md)
+
 ## O ano em resumo
 
 - Presença em eventos presenciais ao longo do ano, como Modular Carnival, Blockchain Rio, Token Economy Conference em Foz do Iguaçu, HackTudo Rio, ETH LATAM e encontros em universidades de Minas Gerais, com brindes e onboarding da Zashi.

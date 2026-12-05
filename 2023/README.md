@@ -1,5 +1,7 @@
 # 2023
 
+🇬🇧 [Read in English](README.en.md)
+
 ## O ano em resumo
 
 - Zcon Vozes Brasil, realizada em 18 de março no Museu do Amanhã, no Rio de Janeiro, com cerca de 60 participantes, e a presença da equipe na Zcon4, em Barcelona, em agosto.

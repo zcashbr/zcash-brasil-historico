@@ -12,7 +12,7 @@ Maio foi centrado no ZconV: a equipe transmitiu o evento ao vivo no YouTube e no
 
 - Transmissão ao vivo do ZconV, de 5 a 10 de maio, com tradução simultânea, banners de palestrantes traduzidos e uma edição de shorts depois do evento.
 - My First Zcash, versão 1, entregue e disponibilizada no Flippingbook.
-- Zpaces com Amandita (Bankless BR) e João Cury (Modular Crypto) sobre provas de conhecimento zero.
+- Zpaces com Amandita (Bankless BR) e João Kury (Modular Crypto) sobre provas de conhecimento zero.
 - Workshops de carteiras com Zashi e YWallet, tutorial sobre atualização da YWallet com swaps e mini workshop sobre depósito e saque de ZEC em exchanges.
 - Dizzy teve saques para endereços transparentes desativados temporariamente porque a Binance rejeitava transações de desblindagem; o front do ZecFaucet foi reescrito em React.js por Jhonattan Ferri.
 - Criação do MLSpamBot, bot de aprendizado de máquina contra spam no Discord, e início de um novo site da Zcash Brasil.

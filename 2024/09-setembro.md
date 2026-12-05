@@ -6,12 +6,12 @@
 
 ## Resumo
 
-Em setembro a equipe apresentou a proposta do quarto trimestre e conseguiu a aprovação do Zechub DAO para uma campanha de marketing com a Blockaffee. Com o acesso ao X bloqueado no Brasil, passou a publicar na Bluesky, e manteve as Weekly Calls 29 a 32, as Arborist Calls 85 e 86 e as traduções de relatórios e atualizações de engenharia.
+Em setembro a equipe apresentou a proposta do quarto trimestre e conseguiu a aprovação do Zechub DAO para uma campanha de marketing com o podcast Blockaffee. Com o acesso ao X bloqueado no Brasil, passou a publicar na Bluesky, e manteve as Weekly Calls 29 a 32, as Arborist Calls 85 e 86 e as traduções de relatórios e atualizações de engenharia.
 
 ## Destaques
 
 - Proposta do 4º trimestre de 2024 publicada no fórum e aprovação, pelo Zechub DAO, da proposta Marketing <> Zcash.
-- Parceria com a rádio Blockaffee: um mês de financiamento da rádio, apoio à segunda edição do especial sobre CBDCs no Brasil e um episódio gravado por Michae2xl sobre por que a privacidade importa.
+- Parceria com o podcast Blockaffee: um mês de financiamento do podcast, apoio à segunda edição do especial sobre CBDCs no Brasil e um episódio gravado por Michae2xl sobre por que a privacidade importa.
 - Bloqueio do X no país: o conteúdo que iria ao X passou a ser publicado na Bluesky, com retorno previsto ao X depois.
 - Conclusão do Zcash Transactions Chart para o dashboard do site da ZecHub.
 - Atualização de mais de 50 artigos em português no repositório da ZecHub no GitHub, feita por Vito.

@@ -1,5 +1,7 @@
 # 2026
 
+🇬🇧 [Read in English](README.en.md)
+
 ## O ano em resumo
 
 - Eventos presenciais: Ipê City (Florianópolis), Zcon Vozes 2 e Tokennation (São Paulo), Blockchain.RIO (Rio de Janeiro, 12 e 13 de agosto) e Zcon 7 (Cancún, 27 a 29 de outubro), além de encontros menores em Belo Horizonte, no Rio e em outros estados.

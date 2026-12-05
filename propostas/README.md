@@ -1,5 +1,7 @@
 # Propostas
 
+🇬🇧 [Read in English](README.en.md)
+
 O texto original de cada proposta enviada à Zcash Community Grants (ZCG), em inglês, com a data de publicação e o link da aprovação. Os reports de cada ano mostram o que foi entregue, e [`dados/pagamentos.csv`](../dados/pagamentos.csv) mostra o que foi pago.
 
 | Proposta | Publicada | Aprovada | Original |
