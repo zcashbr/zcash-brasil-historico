@@ -18,6 +18,8 @@
 
 ## Valores
 
-Este histórico não registra valores para 2022. O ano não tem grant da ZCG no OpenZcash, que é a fonte dos números das outras pastas.
+Em 2022 a Zcash Brasil recebeu US$ 1.000 por mês do programa de embaixadores da Zcash, de maio a dezembro. O valor era dividido entre os integrantes da equipe e também cobria serviços, iniciativas da comunidade e airdrops. Os relatórios do período eram enviados ao Yoditar, que liderava o programa.
+
+O ano não tem grant da ZCG, por isso não aparece no OpenZcash, que é a fonte dos números das outras pastas. A fonte deste valor é a seção "Previous program" da [proposta Zcash Brazil 2023](../propostas/2023-zcash-brazil-2023.md).
 
 [Voltar ao início](../README.md)

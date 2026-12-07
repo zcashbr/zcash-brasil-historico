@@ -10,7 +10,7 @@ The original reports, complete and in English, are on the [Zcash Community Forum
 
 | Year | Grant | Reports | Paid (USD) | Paid (ZEC) | To be paid (USD) |
 |---|---|---:|---:|---:|---:|
-| [2022](2022/README.md) | Ambassador program, no ZCG grant | | | | |
+| [2022](2022/README.md) | Ambassador program, no ZCG grant | | US$ 1,000 per month, May to December | | |
 | [2023](2023/README.md) | Zcash Brazil 2023 | 12 | US$ 41,208.00 | 1,293.302 ZEC |  |
 | [2024](2024/README.md) | Zcash Global <> Zcash Brazil (4 quarters) | 12 | US$ 63,180.00 | 2,184.62 ZEC |  |
 | [2025](2025/README.md) | Zcash Brazil \| 2025 | 12 | US$ 206,582.43 | 3,878.74 ZEC |  |
